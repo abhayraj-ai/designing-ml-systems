@@ -46,3 +46,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Added by repository standards
+.env
+.env.local
+*.pyc
+node_modules/
+.venv/
