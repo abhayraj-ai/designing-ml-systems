@@ -1,5 +1,7 @@
 # Designing ML Systems
 
+[![CI](https://github.com/abhayraj-ai/designing-ml-systems/actions/workflows/ci.yml/badge.svg)](https://github.com/abhayraj-ai/designing-ml-systems/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-PolyForm_Noncommercial-orange.svg)](LICENSE) [![Live demo](https://img.shields.io/badge/demo-live-2ea44f.svg)](https://designing-ml-systems.vercel.app)
+
 Code and companion material for the **Designing ML Systems** blog series.
 
 The series builds system design depth by starting from practical software systems, evolving them under real constraints, and then carrying those foundations into ML platforms, generative AI systems, and agentic infrastructure.
@@ -49,3 +51,15 @@ The production build is written to `dist/` and contains only static assets.
 ## Planned direction
 
 The series starts with software-system foundations such as URL shorteners, rate limiters, notification systems, chat systems, storage systems, caching, observability, and checkout/payment flows. It then moves into ML system design: recommendation systems, feature stores, training platforms, model serving, prediction platforms, experimentation, RAG, LLM inference, AI control planes, and multi-tenant enterprise AI platforms.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the pull request workflow, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community guidelines.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+
+## License
+
+PolyForm Noncommercial 1.0.0. See [LICENSE](LICENSE).
