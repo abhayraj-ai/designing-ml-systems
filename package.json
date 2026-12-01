@@ -12,6 +12,6 @@
     "node": "24.x"
   },
   "dependencies": {
-    "marked": "^16.0.0"
+    "marked": "^18.3.0"
   }
 }
